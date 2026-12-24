@@ -20,8 +20,7 @@ An MBA Finance project using Python to compare urban and rural inflation from Ja
 
 The analysis uses a CSV containing 259 rows and 50 columns.
 
-- **Original publisher:** [Add publisher name]
-- **Dataset source:** [Add original dataset URL]
+- **Dataset source:** MoSPI CPI Press Release, November 2026
 
 The dataset does not include expenditure weights. The averages reported here are unweighted item averages, not official aggregate CPI inflation rates.
 
