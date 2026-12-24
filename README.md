@@ -26,8 +26,7 @@ The analysis uses a CSV containing 259 rows and 50 columns.
 The dataset does not include expenditure weights. The averages reported here are unweighted item averages, not official aggregate CPI inflation rates.
 
 ## NotebookLM
-
-[Open Inflation and Budget Intelligence in NotebookLM](https://notebook.google.com/notebook/e390a410-29e4-40d9-abd1-2d0ee227043f)
+https://notebook.google.com/notebook/08c52e35-b15e-45af-81b7-37a508828cb0
 
 ## Tools Used
 
